@@ -4,7 +4,7 @@ import Image from "next/image";
 // YOUTUBE_VIDEO_ID is just the id from a youtube.com/watch?v=<id> URL.
 const YOUTUBE_VIDEO_ID = "IqpaiFw6K8I";
 const SIDE_PHOTOS = [
-  { src: "/img/you-belong-here-mayor-michelle-wu.jpg", alt: "You Belong Here - Michelle Wu" },
+  { src: "/img/roundtable-discussion.png", alt: "You Belong Here - Michelle Wu" },
   { src: "/img/bird-provider-meet-and-greet.jpg", alt: "BIRD Provider Meet & Greet" },
 ] as const;
 
